@@ -12,7 +12,7 @@ For the final project proposal, I want to create a Linux distribution that will 
 
 ## Block scheme
 
-   
+   ![](https://github.com/LukasMazl/rc-distro/blob/main/img/block.svg)
 
 # Target Build System
 
