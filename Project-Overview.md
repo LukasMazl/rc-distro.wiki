@@ -4,7 +4,7 @@ This repository includes Rc Linux distribution targeted to RaspPi 4. Mainly, thi
 
 For the final project proposal, I want to create a Linux distribution that will help me control a 3D-printed RC car. For controlling RC, a one servo motor and RC car engine are used (controlled over PWM). Wireless control will be provided by an access point created by the Raspberry Pi board on the RC car.
 
-## OS System requirements
+## System requirements
 
 1. The System shall boot during 1-2 minute 
 2. The System shall be accessible via Wifi
