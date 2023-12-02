@@ -18,9 +18,11 @@ For the RC car, it was important to find a powerful engine and strong servo moto
    2. I have selected QuicRun Brushed 540 40T as a car engine.
    3. The car engine needs a regulator to run. For this reason, I used QuicRun 1060 V2.
    4. RC car model (I have selected this one https://www.printables.com/cs/model/472530-yet-another-rc-car-chassis) **
-   5. Raspberry requires at least 3V for running (5V if you need USB and HDMI), but the engine/regulator requires about 12V. Therefore, I have to use 2 separate power modules. For the engine/regulator, I used a 12V 3S Li-Po battery. Three AA batteries (3*1.2V) are used to power Raspberry Pi. I do not plan to use a USB or HDMI while riding the car. For power in the development phase, I plan to use a USB-C power supply cable included in the Raspberry Pi box.
+   5. Raspberry requires at least 3,3V for running (5V if you need USB and HDMI), but the engine/regulator requires about 12V. Therefore, I have to use two separate power modules. For the engine/regulator, I used a 12V 3S Li-Po battery. The servo motor for direction control requires at least 5V. Four AA batteries (5V) are used to power Raspberry Pi. For power in the development and testing phase, I plan to use a USB-C power supply cable included in the Raspberry Pi box.
 
-** **Note**: As a demo, I want to show only the electronic and software parts of this project.
+** **Notes**: 
+    1. As a demo, I want to show only this project's electronic and software parts.
+    2. In the future I plan to use just one Li-Po battery connected to a voltage regulator which will power the engine, servo motor and RaspberryPi. I am taking this project as proof of concept for the software part.
 
 # Open source projects
 Because I want to connect to the Linux system wirelessly, I installed an OpenSSH server on it. Other open-source projects, including OpenSSH, are listed below:
@@ -35,13 +37,13 @@ This section is still open because I am unsure if it is enough.
 This project does not use any other project and does not contain any resources from courses. Everything published in this project was written while absolving the course.
 
 # Source Code Organization
-The source is divided into 3 separate repositories.
+The source is divided into three separate repositories.
    1. Central repository, which includes links to git submodules. https://github.com/LukasMazl/rc-distro
    2. Yocto distribution - https://github.com/LukasMazl/rc-distro-yocto
    3. Application layer - https://github.com/LukasMazl/rc-distro-app-layer
 
 # Team members
-It is very sad actually, but I have to work on the project alone so..
+It is very sad actually, but I have to work on the project alone, soo..
    
   1. Lukas Mazl (Only member, implementing the OS part, application layer part.. The alone guy).
 
