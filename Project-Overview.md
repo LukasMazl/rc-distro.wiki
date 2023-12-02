@@ -58,7 +58,7 @@ It is very sad actually, but I have to work on the project alone, soo..
   1. Lukas Mazl (Only member, implementing the OS part, application layer part.. The alone guy).
 
 # Schedule Page
-https://github.com/users/LukasMazl/projects/1/views/1
+https://github.com/users/LukasMazl/projects/1/views/1?groupedBy%5BcolumnId%5D=67003940
  
 
  
