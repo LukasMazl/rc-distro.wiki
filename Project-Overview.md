@@ -18,7 +18,7 @@ For the RC car, it was important to find a powerful engine and strong servo moto
    2. I have selected QuicRun Brushed 540 40T as a car engine.
    3. The car engine needs a regulator to run. For this reason, I used QuicRun 1060 V2.
    4. RC car model (I have selected this one https://www.printables.com/cs/model/472530-yet-another-rc-car-chassis) **
-   5. Raspberry requires 5V for running, but the engine/regulator requires about 12V. Therefore I have to use 2 separate power modules. For the engine/regulator, I used a 12V 3S Li-Po battery. Four AAA batteries are used to power Raspberry Pi.
+   5. Raspberry requires at least 3V for running (5V if you need USB and HDMI), but the engine/regulator requires about 12V. Therefore, I have to use 2 separate power modules. For the engine/regulator, I used a 12V 3S Li-Po battery. Three AA batteries (3*1.2V) are used to power Raspberry Pi. I do not plan to use a USB or HDMI while riding the car. For power in the development phase, I plan to use a USB-C power supply cable included in the Raspberry Pi box.
 
 ** **Note**: As a demo, I want to show only the electronic and software parts of this project.
 
