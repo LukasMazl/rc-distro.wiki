@@ -41,7 +41,7 @@ The source is divided into 3 separate repositories.
    3. Application layer - https://github.com/LukasMazl/rc-distro-app-layer
 
 # Team members
-It is very sad actually, but I have to work on this project alone so..
+It is very sad actually, but I have to work on the project alone so..
    
   1. Lukas Mazl (Only member, implementing the OS part, application layer part.. The alone guy).
 
