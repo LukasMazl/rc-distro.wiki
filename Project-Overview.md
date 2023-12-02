@@ -1,12 +1,52 @@
 # Overview
 
-This repository includes Rc Linux distribution targeted to RaspPi 4. Mainly, this section is the outcome of Coursera`s course.
+This repository includes Rc Linux distribution targeted to RaspPi 4. Mainly, this section is the outcome of [Coursera`s course.](https://www.coursera.org/learn/linux-embedded-systems-topics-projects)
 
-As the final project proposal, I want to create a linux distribution, which will help me to control a 3D printed RC car. For controlling RC are used servos motors (controlled over PWM). Wireless controlling will be provided by an access point created by the raspberry boarded on the RC car.
+For the final project proposal, I want to create a Linux distribution that will help me control a 3D-printed RC car. For controlling RC, a one servo motor and RC car engine are used (controlled over PWM). Wireless control will be provided by an access point created by the Raspberry Pi board on the RC car.
 
 # Target Build System
 
-For this project for the selected Yocto build system, because I have a little experience with it.
+I selected the Yocto build system for this project because I have little experience with it.
 
 # Hardware Platform
+The selected hardware platform is Raspberry Pi [https://www.raspberrypi.com/products/raspberry-pi-4-model-b/].
 
+# Other hardware
+For the RC car, it was important to find a powerful engine and strong servo motor.
+
+   1. As a servo motor which controls the car's direction SA-1258TG motor was selected.
+   2. I have selected QuicRun Brushed 540 40T as a car engine.
+   3. The car engine needs a regulator to run. For this reason, I used QuicRun 1060 V2.
+   4. RC car model (I have selected this one https://www.printables.com/cs/model/472530-yet-another-rc-car-chassis) **
+   5. Raspberry requires 5V for running, but the engine/regulator requires about 12V. Therefore I have to use 2 separate power modules. For the engine/regulator, I used a 12V 3S Li-Po battery. Four AAA batteries are used to power Raspberry Pi.
+
+** **Note**: As a demo, I want to show only the electronic and software parts of this project.
+
+# Open source projects
+Because I want to connect to the Linux system wirelessly, I installed an OpenSSH server on it. Other open-source projects, including OpenSSH, are listed below:
+
+  1. OpenSSH server and client https://github.com/openssh/openssh-portable
+  2. Python libraries:
+        1. Flask - For making a web API (https://github.com/pallets/flask)
+
+This section is still open because I am unsure if it is enough.
+
+# Other content
+This project does not use any other project and does not contain any resources from courses. Everything published in this project was written while absolving the course.
+
+# Source Code Organization
+The source is divided into 3 separate repositories.
+   1. Central repository, which includes links to git submodules. https://github.com/LukasMazl/rc-distro
+   2. Yocto distribution - https://github.com/LukasMazl/rc-distro-yocto
+   3. Application layer - https://github.com/LukasMazl/rc-distro-app-layer
+
+# Team members
+It is very sad, but I have to work on this project alone so..
+   
+  1. Lukas Mazl (Only member, implementing the OS part, application layer part.. The alone guy).
+
+# Schedule Page
+https://github.com/users/LukasMazl/projects/1/views/1
+ 
+
+ 
